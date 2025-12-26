@@ -1,0 +1,665 @@
+{
+  "tema": "El clima de España",
+  "preguntas": [
+    {
+      "question": "¿Qué es el clima de un lugar?",
+      "options": {
+        "A": "La cantidad de viento que sopla en una zona",
+        "B": "El tiempo atmosférico de un día concreto",
+        "C": "El conjunto de temperaturas y precipitaciones a lo largo de muchos años",
+        "D": "La vegetación que crece en un territorio"
+      },
+      "correct": "C",
+      "difficulty": "easy"
+    },
+    {
+      "question": "¿Cuáles son los elementos del clima?",
+      "options": {
+        "A": "El relieve y el mar",
+        "B": "La altitud y la latitud",
+        "C": "El viento y la presión atmosférica",
+        "D": "Las temperaturas y las precipitaciones"
+      },
+      "correct": "D",
+      "difficulty": "easy"
+    },
+    {
+      "question": "¿Qué factores modifican el clima de un lugar?",
+      "options": {
+        "A": "La distancia al ecuador, la proximidad al mar y el relieve",
+        "B": "La orientación de las montañas y los valles",
+        "C": "La vegetación, los ríos y las costas",
+        "D": "La densidad de población y el turismo"
+      },
+      "correct": "A",
+      "difficulty": "easy"
+    },
+    {
+      "question": "¿Por qué la distancia al ecuador influye en el clima?",
+      "options": {
+        "A": "Porque determina el tipo de suelo y sus minerales",
+        "B": "Porque cerca del ecuador los rayos solares llegan más perpendiculares y calientan más",
+        "C": "Porque cuanto más lejos del ecuador, más cerca está el mar",
+        "D": "Porque aumenta siempre la vegetación de forma automática"
+      },
+      "correct": "B",
+      "difficulty": "easy"
+    },
+    {
+      "question": "¿Cómo llegan los rayos solares a la zona cálida?",
+      "options": {
+        "A": "Muy inclinados y débiles",
+        "B": "Solo llegan en invierno",
+        "C": "No llegan nunca directamente",
+        "D": "De forma perpendicular durante todo el año"
+      },
+      "correct": "D",
+      "difficulty": "easy"
+    },
+    {
+      "question": "¿Qué caracteriza a las zonas frías de la Tierra?",
+      "options": {
+        "A": "Rayos solares muy inclinados y temperaturas bajas",
+        "B": "Lluvias abundantes todo el año y calor constante",
+        "C": "Rayos solares perpendiculares y altas temperaturas",
+        "D": "Ausencia total de estaciones y de viento"
+      },
+      "correct": "A",
+      "difficulty": "easy"
+    },
+    {
+      "question": "¿Dónde se localizan las zonas templadas?",
+      "options": {
+        "A": "En torno al ecuador",
+        "B": "Solo en los océanos",
+        "C": "Entre la zona cálida y las zonas frías",
+        "D": "En el centro exacto de cada continente"
+      },
+      "correct": "C",
+      "difficulty": "easy"
+    },
+    {
+      "question": "¿Qué son las temperaturas?",
+      "options": {
+        "A": "La fuerza del viento en un lugar",
+        "B": "La cantidad de calor que tiene el aire",
+        "C": "La cantidad de agua que cae en un lugar",
+        "D": "La altura del relieve sobre el nivel del mar"
+      },
+      "correct": "B",
+      "difficulty": "easy"
+    },
+    {
+      "question": "¿Con qué instrumento se miden las precipitaciones?",
+      "options": {
+        "A": "Termómetro",
+        "B": "Sismógrafo",
+        "C": "Pluviómetro",
+        "D": "Anemómetro"
+      },
+      "correct": "C",
+      "difficulty": "easy"
+    },
+    {
+      "question": "¿Cómo influye el mar en el clima de las zonas costeras?",
+      "options": {
+        "A": "Hace que llueva siempre menos que en el interior",
+        "B": "Suaviza las temperaturas durante el año",
+        "C": "Impide completamente la formación de nubes",
+        "D": "Aumenta la altitud media del relieve"
+      },
+      "correct": "B",
+      "difficulty": "easy"
+    },
+    {
+      "question": "¿Qué ocurre con la temperatura al aumentar la altitud?",
+      "options": {
+        "A": "Se mantiene constante",
+        "B": "Aumenta",
+        "C": "Depende solo del mar",
+        "D": "Disminuye"
+      },
+      "correct": "D",
+      "difficulty": "easy"
+    },
+    {
+      "question": "¿Por qué suele llover más en las montañas?",
+      "options": {
+        "A": "Porque están más cerca del mar",
+        "B": "Porque tienen menos vegetación",
+        "C": "Porque el aire húmedo asciende, se enfría y se condensa",
+        "D": "Porque reciben más sol"
+      },
+      "correct": "C",
+      "difficulty": "easy"
+    },
+    {
+      "question": "¿Cuántos tipos de clima se distinguen en España según el documento?",
+      "options": {
+        "A": "Tres: oceánico, mediterráneo y subtropical",
+        "B": "Cuatro: oceánico, mediterráneo, subtropical y de montaña",
+        "C": "Dos: húmedo y seco",
+        "D": "Cinco: oceánico, continental, mediterráneo, tropical y de montaña"
+      },
+      "correct": "B",
+      "difficulty": "medium"
+    },
+    {
+      "question": "¿Por qué España presenta climas diferentes?",
+      "options": {
+        "A": "Porque toda España está a la misma altura",
+        "B": "Porque no influye la distancia al ecuador",
+        "C": "Porque la distancia al ecuador, el mar y el relieve actúan de forma distinta según la zona",
+        "D": "Porque en España no hay montañas"
+      },
+      "correct": "C",
+      "difficulty": "medium"
+    },
+    {
+      "question": "¿En qué zona climática se encuentra España?",
+      "options": {
+        "A": "En la zona templada del hemisferio norte",
+        "B": "En la zona cálida ecuatorial",
+        "C": "En la zona fría del hemisferio sur",
+        "D": "En una zona polar permanente"
+      },
+      "correct": "A",
+      "difficulty": "medium"
+    },
+    {
+      "question": "¿Qué clima se da en el norte de la Península Ibérica?",
+      "options": {
+        "A": "Clima mediterráneo seco",
+        "B": "Clima subtropical",
+        "C": "Clima oceánico",
+        "D": "Clima polar"
+      },
+      "correct": "C",
+      "difficulty": "medium"
+    },
+    {
+      "question": "¿Qué característica tienen las temperaturas del clima oceánico?",
+      "options": {
+        "A": "Son muy altas en verano y muy bajas en invierno",
+        "B": "Superan siempre los 30 $^{\\circ}C$",
+        "C": "Son suaves durante todo el año",
+        "D": "Presentan grandes contrastes térmicos"
+      },
+      "correct": "C",
+      "difficulty": "medium"
+    },
+    {
+      "question": "¿Cómo son las precipitaciones del clima oceánico?",
+      "options": {
+        "A": "No superan los 300 $l/m^2$ anuales",
+        "B": "Son frecuentes durante todo el año",
+        "C": "Se producen solo en invierno",
+        "D": "Son escasas y concentradas en verano"
+      },
+      "correct": "B",
+      "difficulty": "medium"
+    },
+    {
+      "question": "¿Qué clima es el más extendido en España?",
+      "options": {
+        "A": "El clima de montaña",
+        "B": "El clima oceánico",
+        "C": "El clima mediterráneo",
+        "D": "El clima subtropical"
+      },
+      "correct": "C",
+      "difficulty": "medium"
+    },
+    {
+      "question": "¿Qué rasgo común presentan todos los climas mediterráneos?",
+      "options": {
+        "A": "Precipitaciones escasas y sequía estival",
+        "B": "Temperaturas muy bajas en invierno",
+        "C": "Ausencia total de lluvias",
+        "D": "Lluvias abundantes durante todo el año"
+      },
+      "correct": "A",
+      "difficulty": "medium"
+    },
+    {
+      "question": "¿Dónde se localiza principalmente el clima subtropical?",
+      "options": {
+        "A": "En la Meseta Central",
+        "B": "En el norte peninsular",
+        "C": "En los Pirineos",
+        "D": "En las islas Canarias"
+      },
+      "correct": "D",
+      "difficulty": "medium"
+    },
+    {
+      "question": "¿Qué influencia tiene el mar en las zonas costeras de España?",
+      "options": {
+        "A": "Aumenta siempre las temperaturas en invierno",
+        "B": "Reduce las precipitaciones a cero",
+        "C": "Suaviza las temperaturas y reduce los contrastes térmicos",
+        "D": "Impide que existan estaciones del año"
+      },
+      "correct": "C",
+      "difficulty": "medium"
+    },
+    {
+      "question": "¿Qué clima aparece en las zonas de mayor altitud?",
+      "options": {
+        "A": "El clima mediterráneo típico",
+        "B": "El clima oceánico",
+        "C": "El clima subtropical",
+        "D": "El clima de montaña"
+      },
+      "correct": "D",
+      "difficulty": "medium"
+    },
+    {
+      "question": "¿Cómo son las temperaturas en el clima de montaña?",
+      "options": {
+        "A": "Suaves gracias a la influencia del mar",
+        "B": "Bajas durante todo el año",
+        "C": "Constantes y elevadas",
+        "D": "Altas en verano y suaves en invierno"
+      },
+      "correct": "B",
+      "difficulty": "medium"
+    },
+    {
+      "question": "¿Qué tipo de clima ocupa la mayor parte del territorio español según el documento?",
+      "options": {
+        "A": "Clima de montaña",
+        "B": "Clima oceánico",
+        "C": "Clima subtropical",
+        "D": "Clima mediterráneo"
+      },
+      "correct": "D",
+      "difficulty": "hard"
+    },
+    {
+      "question": "¿Cuántas variantes del clima mediterráneo se distinguen en el documento?",
+      "options": {
+        "A": "Dos: costero e interior",
+        "B": "Tres: típico, de interior y seco",
+        "C": "Una sola variedad",
+        "D": "Cuatro: húmedo, seco, continental y marítimo"
+      },
+      "correct": "B",
+      "difficulty": "hard"
+    },
+    {
+      "question": "¿Qué característica comparten todas las variedades del clima mediterráneo?",
+      "options": {
+        "A": "Las lluvias se concentran en verano",
+        "B": "La sequía se produce en invierno",
+        "C": "Tienen sequía estival y precipitaciones escasas",
+        "D": "Las temperaturas son bajas todo el año"
+      },
+      "correct": "C",
+      "difficulty": "hard"
+    },
+    {
+      "question": "¿En qué estación se produce la sequía estival del clima mediterráneo?",
+      "options": {
+        "A": "En otoño",
+        "B": "En verano",
+        "C": "En primavera",
+        "D": "En invierno"
+      },
+      "correct": "B",
+      "difficulty": "hard"
+    },
+    {
+      "question": "¿Cuál es el límite aproximado de precipitaciones anuales del clima mediterráneo?",
+      "options": {
+        "A": "Más de 1.000 $l/m^2$ al año",
+        "B": "Exactamente 800 $l/m^2$ al año",
+        "C": "Más de 1.500 $l/m^2$ al año",
+        "D": "Menos de 600 $l/m^2$ al año"
+      },
+      "correct": "D",
+      "difficulty": "hard"
+    },
+    {
+      "question": "¿Dónde se localiza principalmente el clima mediterráneo típico?",
+      "options": {
+        "A": "En el norte de la Península",
+        "B": "En la costa mediterránea y la costa atlántica andaluza",
+        "C": "En las zonas más elevadas",
+        "D": "En las islas Canarias"
+      },
+      "correct": "B",
+      "difficulty": "hard"
+    },
+    {
+      "question": "¿Cómo son las temperaturas del clima mediterráneo típico?",
+      "options": {
+        "A": "Inviernos muy fríos y veranos suaves",
+        "B": "Temperaturas constantes todo el año",
+        "C": "Veranos fríos e inviernos suaves",
+        "D": "Inviernos templados y veranos calurosos"
+      },
+      "correct": "D",
+      "difficulty": "hard"
+    },
+    {
+      "question": "¿Dónde se localiza el clima mediterráneo de interior?",
+      "options": {
+        "A": "En el interior peninsular",
+        "B": "En el litoral cantábrico",
+        "C": "En las islas Canarias",
+        "D": "Solo en la costa mediterránea"
+      },
+      "correct": "A",
+      "difficulty": "hard"
+    },
+    {
+      "question": "¿Por qué las temperaturas del clima mediterráneo de interior son más extremas?",
+      "options": {
+        "A": "Porque el mar suaviza más el interior que la costa",
+        "B": "Porque el interior está alejado del mar y no recibe su influencia suavizadora",
+        "C": "Porque el interior recibe rayos solares perpendiculares todo el año",
+        "D": "Porque el interior está siempre cubierto de nubes"
+      },
+      "correct": "B",
+      "difficulty": "hard"
+    },
+    {
+      "question": "¿Cuántas precipitaciones anuales se recogen aproximadamente en el clima mediterráneo de interior?",
+      "options": {
+        "A": "Exactamente 800 $l/m^2$ al año",
+        "B": "Más de 2.000 $l/m^2$ al año",
+        "C": "Alrededor de 400 $l/m^2$ al año",
+        "D": "Más de 1.200 $l/m^2$ al año"
+      },
+      "correct": "C",
+      "difficulty": "hard"
+    },
+    {
+      "question": "¿Dónde se localiza el clima mediterráneo seco según el documento?",
+      "options": {
+        "A": "En el norte de la Península",
+        "B": "En las zonas más elevadas",
+        "C": "En el interior húmedo del noroeste",
+        "D": "En el sureste peninsular"
+      },
+      "correct": "D",
+      "difficulty": "hard"
+    },
+    {
+      "question": "¿Qué característica define mejor al clima mediterráneo seco?",
+      "options": {
+        "A": "Temperaturas frías todo el año",
+        "B": "Ausencia total de verano seco",
+        "C": "Precipitaciones muy reducidas y temperaturas elevadas",
+        "D": "Lluvias abundantes y temperaturas suaves"
+      },
+      "correct": "C",
+      "difficulty": "hard"
+    },
+    {
+      "question": "Según el documento, ¿cuántos climas principales se reconocen en España?",
+      "options": {
+        "A": "Cuatro: oceánico, mediterráneo, subtropical y de montaña",
+        "B": "Dos: cálido y frío",
+        "C": "Cinco: oceánico, mediterráneo, continental, tropical y polar",
+        "D": "Tres: oceánico, mediterráneo y subtropical"
+      },
+      "correct": "A",
+      "difficulty": "very-hard"
+    },
+    {
+      "question": "¿Cuáles son los cuatro climas de España?",
+      "options": {
+        "A": "Oceánico, mediterráneo, subtropical y de montaña",
+        "B": "Tropical, ecuatorial, polar y templado",
+        "C": "Continental, monzónico, desértico y alpino",
+        "D": "Mediterráneo, ecuatorial, polar y oceánico"
+      },
+      "correct": "A",
+      "difficulty": "very-hard"
+    },
+    {
+      "question": "¿Por qué existen distintos climas en España?",
+      "options": {
+        "A": "Porque todas las regiones están a la misma distancia del mar",
+        "B": "Porque la distancia al ecuador, la proximidad al mar y el relieve varían según la zona",
+        "C": "Porque España está en la zona cálida",
+        "D": "Porque no hay diferencias de altitud"
+      },
+      "correct": "B",
+      "difficulty": "very-hard"
+    },
+    {
+      "question": "¿En qué zona climática del planeta está situada España?",
+      "options": {
+        "A": "En la zona templada",
+        "B": "En la zona fría",
+        "C": "En la zona cálida",
+        "D": "En la zona polar"
+      },
+      "correct": "A",
+      "difficulty": "very-hard"
+    },
+    {
+      "question": "¿Qué efecto tiene la proximidad al mar en el clima?",
+      "options": {
+        "A": "Aumenta la altitud media del territorio",
+        "B": "Provoca siempre sequía total en verano",
+        "C": "Suaviza las temperaturas y reduce los contrastes térmicos",
+        "D": "Hace que las temperaturas sean extremas todo el año"
+      },
+      "correct": "C",
+      "difficulty": "very-hard"
+    },
+    {
+      "question": "¿Cómo son las temperaturas en el interior de la Península respecto a la costa?",
+      "options": {
+        "A": "Son más extremas: inviernos más fríos y veranos más calurosos",
+        "B": "Son siempre más suaves que en la costa",
+        "C": "Son idénticas a las de la costa en cualquier estación",
+        "D": "Son más cálidas en invierno y más frías en verano"
+      },
+      "correct": "A",
+      "difficulty": "very-hard"
+    },
+    {
+      "question": "¿Qué factor explica que el clima de montaña sea diferente al de las llanuras?",
+      "options": {
+        "A": "La distancia al ecuador",
+        "B": "La altura del relieve",
+        "C": "La presencia de mares cerrados",
+        "D": "La existencia de ríos subterráneos"
+      },
+      "correct": "B",
+      "difficulty": "very-hard"
+    },
+    {
+      "question": "¿En qué territorio español aparece el clima subtropical según el texto?",
+      "options": {
+        "A": "En los Pirineos",
+        "B": "En la Meseta Central",
+        "C": "En las islas Canarias",
+        "D": "En el litoral cantábrico"
+      },
+      "correct": "C",
+      "difficulty": "very-hard"
+    },
+    {
+      "question": "¿Qué clima predomina en el norte de la Península Ibérica?",
+      "options": {
+        "A": "Clima oceánico",
+        "B": "Clima mediterráneo seco",
+        "C": "Clima de montaña",
+        "D": "Clima subtropical"
+      },
+      "correct": "A",
+      "difficulty": "very-hard"
+    },
+    {
+      "question": "¿Por qué suele llover más en las montañas (explicación detallada)?",
+      "options": {
+        "A": "Porque el mar empuja la lluvia sin que el aire cambie",
+        "B": "Porque el aire húmedo asciende, se enfría y se condensa formando nubes",
+        "C": "Porque la vegetación atrae la lluvia por sí sola",
+        "D": "Porque el sol calienta menos y por eso desaparecen las nubes"
+      },
+      "correct": "B",
+      "difficulty": "very-hard"
+    },
+    {
+      "question": "¿Qué influencia tiene el mar en las zonas costeras (formulación aplicada)?",
+      "options": {
+        "A": "Favorece grandes contrastes térmicos entre estaciones",
+        "B": "Suaviza las temperaturas y hace menos extremos los inviernos y veranos",
+        "C": "Hace que siempre llueva menos de 100 $l/m^2$ al año",
+        "D": "Elimina por completo las precipitaciones"
+      },
+      "correct": "B",
+      "difficulty": "very-hard"
+    },
+    {
+      "question": "¿Qué factor climático está directamente relacionado con la presencia de cordilleras y llanuras?",
+      "options": {
+        "A": "La distancia al ecuador",
+        "B": "La proximidad al mar",
+        "C": "El relieve",
+        "D": "La longitud del día"
+      },
+      "correct": "C",
+      "difficulty": "very-hard"
+    },
+    {
+      "question": "¿Cómo se denomina el clima propio de las zonas más elevadas?",
+      "options": {
+        "A": "Clima oceánico",
+        "B": "Clima mediterráneo",
+        "C": "Clima subtropical",
+        "D": "Clima de montaña"
+      },
+      "correct": "D",
+      "difficulty": "expert"
+    },
+    {
+      "question": "¿Qué ocurre con la temperatura a medida que aumenta la altitud (formulación equivalente)?",
+      "options": {
+        "A": "Aumenta siempre en la montaña",
+        "B": "Disminuye conforme se asciende",
+        "C": "Se mantiene igual a cualquier altura",
+        "D": "Depende solo de la latitud y nunca de la altura"
+      },
+      "correct": "B",
+      "difficulty": "expert"
+    },
+    {
+      "question": "¿Cómo son las temperaturas en el clima de montaña durante el año?",
+      "options": {
+        "A": "Bajas durante gran parte del año",
+        "B": "Altas y estables todo el año",
+        "C": "Suaves en todas las estaciones",
+        "D": "Muy altas en invierno y suaves en verano"
+      },
+      "correct": "A",
+      "difficulty": "expert"
+    },
+    {
+      "question": "¿Cómo son los inviernos en las zonas de clima de montaña?",
+      "options": {
+        "A": "Largos y fríos",
+        "B": "Cálidos y muy secos",
+        "C": "Cortos y templados",
+        "D": "Sin precipitaciones en ningún caso"
+      },
+      "correct": "A",
+      "difficulty": "expert"
+    },
+    {
+      "question": "¿Cómo son los veranos en el clima de montaña?",
+      "options": {
+        "A": "Muy largos y extremadamente calurosos",
+        "B": "Cortos y frescos",
+        "C": "Cálidos y sin cambios respecto al invierno",
+        "D": "Siempre lluviosos y tropicales"
+      },
+      "correct": "B",
+      "difficulty": "expert"
+    },
+    {
+      "question": "¿Qué ocurre con las precipitaciones en el clima de montaña?",
+      "options": {
+        "A": "No existen precipitaciones por encima de 1.000 m",
+        "B": "Son abundantes",
+        "C": "Son escasas y solo se dan en verano",
+        "D": "Son nulas en invierno"
+      },
+      "correct": "B",
+      "difficulty": "expert"
+    },
+    {
+      "question": "¿En qué forma suelen caer las precipitaciones en invierno en la montaña?",
+      "options": {
+        "A": "En forma de nieve",
+        "B": "Siempre en forma de granizo en verano",
+        "C": "En forma de rocío únicamente",
+        "D": "Solo en forma de lluvia cálida"
+      },
+      "correct": "A",
+      "difficulty": "expert"
+    },
+    {
+      "question": "¿Qué factor explica principalmente el clima de montaña?",
+      "options": {
+        "A": "La cercanía al ecuador",
+        "B": "La altura del relieve",
+        "C": "La distancia a los polos magnéticos",
+        "D": "La existencia de playas cercanas"
+      },
+      "correct": "B",
+      "difficulty": "expert"
+    },
+    {
+      "question": "¿Qué sucede con la vegetación a medida que se asciende en la montaña?",
+      "options": {
+        "A": "Se escalona en pisos según la altura",
+        "B": "Se mantiene exactamente igual desde la base a la cumbre",
+        "C": "Aparecen solo palmeras y plantas tropicales",
+        "D": "Desaparece toda vegetación por encima de 200 m"
+      },
+      "correct": "A",
+      "difficulty": "expert"
+    },
+    {
+      "question": "¿Qué tipo de vegetación aparece en las zonas más bajas de la montaña?",
+      "options": {
+        "A": "Glaciares y hielo permanente",
+        "B": "Prados sin árboles en toda la ladera",
+        "C": "Árboles como encinas o robles",
+        "D": "Solo rocas desnudas y arena"
+      },
+      "correct": "C",
+      "difficulty": "expert"
+    },
+    {
+      "question": "¿Qué vegetación es característica cerca de las cumbres?",
+      "options": {
+        "A": "Bosques densos de encinas y alcornoques",
+        "B": "Selvas tropicales con lluvias diarias",
+        "C": "Prados naturales y rocas",
+        "D": "Cultivos de regadío intensivo"
+      },
+      "correct": "C",
+      "difficulty": "expert"
+    },
+    {
+      "question": "¿Por qué en las cimas más altas casi no hay vegetación?",
+      "options": {
+        "A": "Porque el sol calienta demasiado y quema cualquier planta",
+        "B": "Porque el frío extremo y las bajas temperaturas impiden el crecimiento",
+        "C": "Porque siempre llueve más de 2.000 $l/m^2$ al año",
+        "D": "Porque la proximidad al mar elimina la humedad"
+      },
+      "correct": "B",
+      "difficulty": "expert"
+    }
+  ]
+}
